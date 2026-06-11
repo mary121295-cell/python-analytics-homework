@@ -1,5 +1,3 @@
-print("Я ЗАПУСТИЛА ANALYSIS.PY")
-
 import pandas as pd
 
 data = {
