@@ -10,5 +10,4 @@ df = pd.DataFrame(data)
 print("Продажі по містах:")
 print(df)
 
-average_sales = df["sales"].mean()
-print("Середнє значення:", average_sales)
+print("Середнє значення:", df["sales"].mean())
